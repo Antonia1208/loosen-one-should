@@ -1,5 +1,7 @@
 # Shame Resilience 陪伴练习
 
+[English README](README.en.md) · [英文版源码](en.html)（下载后用浏览器打开）
+
 [打开在线练习](https://loosen-one-should.antonia1208.chatgpt.site)
 
 当「这件事没做好」变成「我不够好」，试着停下来，看看这份期待从哪里来。
