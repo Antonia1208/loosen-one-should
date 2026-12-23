@@ -1,4 +1,4 @@
-# 松开一个「应该」 · Loosen One Should
+# Shame Resilience 陪伴练习
 
 [打开在线练习](https://loosen-one-should.antonia1208.chatgpt.site)
 
